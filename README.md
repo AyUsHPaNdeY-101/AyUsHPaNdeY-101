@@ -32,20 +32,33 @@ I am an engineering student focused on turning raw, messy datasets into meaningf
 
 ### 📊 GitHub Stats:
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ayushpandey-101&show_icons=true&theme=dark&hide_border=true)](https://github.com/AyUsHPaNdeY-101)
+<div align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=ayushpandey-101&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
+</div>
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ayushpandey-101&theme=dark&hide_border=true)](https://github.com/AyUsHPaNdeY-101)
+<br>
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayushpandey-101&layout=compact&theme=dark&hide_border=true)](https://github.com/AyUsHPaNdeY-101)
+<div align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayushpandey-101&theme=dark&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<br>
+
+<div align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushpandey-101&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
+</div>
 
 ---
 
 ### 🏆 GitHub Trophies
 
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=ayushpandey-101&theme=darkhub&no-frame=true&no-bg=true&margin-w=15)](https://github.com/AyUsHPaNdeY-101)
+<div align="left">
+  <img src="https://github-profile-trophy.vercel.app/?username=ayushpandey-101&theme=darkhub&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
+</div>
 
 ---
 
 ### ✍️ Random Dev Quote
-
-![Random Dev Quote](https://github-readme-quotes.herokuapp.com/quote?theme=dark)
+<div align="left">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote" />
+</div>
