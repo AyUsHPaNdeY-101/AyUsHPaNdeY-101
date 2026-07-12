@@ -49,7 +49,13 @@ I am an engineering student focused on turning raw, messy datasets into meaningf
 </div>
 
 ---
+### 🏆 GitHub Trophies
 
+<div align="left">
+  <img src="https://github-profile-trophy-peach-one.vercel.app/api?username=ayushpandey-101&theme=darkhub&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
+</div>
+
+---
 
 ### ✍️ Random Dev Quote
 
