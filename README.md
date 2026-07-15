@@ -19,32 +19,43 @@ I am an engineering student focused on turning raw, messy datasets into meaningf
 
 ---
 
-### 💻 Tech Stack:
+## 💻 Tech Stack & Tools
 
+### Languages & Databases
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=microsoft-power-bi&logoColor=black)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+
+### Machine Learning & Data Science
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+
+### Business Intelligence
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=microsoft-power-bi&logoColor=black)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+
+### Development & Tools
+![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
 ### 📊 GitHub Stats:
 
-<div align="left">
+<div align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=ayushpandey-101&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
 </div>
 
 <br>
 
-<div align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayushpandey-101&theme=dark&hide_border=true&v=20260712" alt="GitHub Streak" />
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayushpandey-101&theme=dark&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <br>
 
-<div align="left">
+<div align="center">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ayushpandey-101&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
 </div>
 
